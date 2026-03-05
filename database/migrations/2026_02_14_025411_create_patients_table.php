@@ -30,9 +30,7 @@ return new class extends Migration
             $table->text('resume_syndromique')->nullable();
             $table->text('hypothese_diagnostic')->nullable();
             $table->text('paraclinique')->nullable();
-            $table->text('biologie')->nullable();
-            $table->text('imagerie')->nullable();
-            $table->text('anopath')->nullable();
+            $table->text('anapath')->nullable();
             $table->text('diagnostic_positif')->nullable();
             $table->text('conduite_a_tenir')->nullable();
 

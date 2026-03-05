@@ -95,9 +95,7 @@ class PatientController extends Controller
             'resume_syndromique' => 'nullable|string',
             'hypothese_diagnostic' => 'nullable|string',
             'paraclinique' => 'nullable|string',
-            'biologie' => 'nullable|string',
-            'imagerie' => 'nullable|string',
-            'anopath' => 'nullable|string',
+            'anapath' => 'nullable|string',
             'diagnostic_positif' => 'nullable|string',
             'conduite_a_tenir' => 'nullable|string',
 
@@ -135,9 +133,7 @@ class PatientController extends Controller
             'resume_syndromique' => 'sometimes|nullable|string',
             'hypothese_diagnostic' => 'sometimes|nullable|string',
             'paraclinique' => 'sometimes|nullable|string',
-            'biologie' => 'sometimes|nullable|string',
-            'imagerie' => 'sometimes|nullable|string',
-            'anopath' => 'sometimes|nullable|string',
+            'anapath' => 'sometimes|nullable|string',
             'diagnostic_positif' => 'sometimes|nullable|string',
             'conduite_a_tenir' => 'sometimes|nullable|string',
 
